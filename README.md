@@ -41,3 +41,7 @@ React, TypeScript, Vite and Tailwind CSS. No server: the best score stays in the
 ## Logos
 
 Most shapes come from [Simple Icons](https://simpleicons.org) (CC0), the others are drawn by hand. Logos and brand names belong to their respective owners. This is a fan game, with no affiliation or endorsement.
+
+## License
+
+The code is under the [MIT license](LICENSE). It does not cover the logos and brand names above.
