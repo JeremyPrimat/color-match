@@ -1,0 +1,72 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/geist';
+
+:root {
+  color-scheme: light dark;
+  --background: light-dark(#ffffff, #050506);
+  --surface: light-dark(#f5f5f7, #121214);
+  --raised: light-dark(#ebebef, #1d1d20);
+  --foreground: light-dark(#0b0b0c, #f5f5f7);
+  --muted: light-dark(#65656b, #a1a1a6);
+  --line: light-dark(rgb(0 0 0 / 0.09), rgb(255 255 255 / 0.08));
+  /* Replaced by a colour the player mixed, at the end of a game. */
+  --accent: #ff4a1c;
+  --on-accent: #0b0b0c;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --font-sans: 'Geist Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  h1 {
+    @apply font-semibold tracking-tight text-balance;
+  }
+  :focus-visible {
+    outline: 2px solid var(--foreground);
+    outline-offset: 3px;
+  }
+  button {
+    cursor: pointer;
+  }
+}
+
+.hue-slider {
+  display: block;
+  width: 100%;
+  height: 1.75rem;
+  appearance: none;
+  border-radius: 999px;
+  cursor: pointer;
+  touch-action: none;
+  background: linear-gradient(90deg, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
+}
+.hue-slider::-webkit-slider-thumb {
+  appearance: none;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  border: 3px solid #fff;
+  background: var(--thumb);
+  box-shadow: 0 0 0 1.5px rgb(0 0 0 / 0.5);
+}
+.hue-slider::-moz-range-thumb {
+  box-sizing: border-box;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 999px;
+  border: 3px solid #fff;
+  background: var(--thumb);
+  box-shadow: 0 0 0 1.5px rgb(0 0 0 / 0.5);
+}
